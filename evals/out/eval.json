@@ -1,0 +1,964 @@
+{
+ "date": "2026-12-18 21:35 UTC",
+ "mode": "ollama",
+ "ollama": {
+  "version": "0.40.22",
+  "models": [
+   "bge-m3:latest",
+   "qwen3-vl:2b",
+   "qwen3:1.7b"
+  ]
+ },
+ "machine": {
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "cores": 12,
+  "ram_gb": 5.9,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB",
+  "python": "3.13.13"
+ },
+ "seed": 42,
+ "workload": {
+  "embedder": "bge-m3",
+  "threshold": 0.96,
+  "max_tokens": 160,
+  "gateway": {
+   "n": 200,
+   "status": {
+    "200": 200
+   },
+   "errors": {},
+   "by_kind": {
+    "simple": 120,
+    "complex": 30,
+    "pii": 30,
+    "negative": 20
+   },
+   "by_lang": {
+    "ru": 92,
+    "kk": 60,
+    "en": 48
+   },
+   "by_team": {
+    "product": 158,
+    "risk": 42
+   },
+   "cache": {
+    "miss": 79,
+    "semantic": 12,
+    "bypass": 30,
+    "exact": 79
+   },
+   "hit_rate": 0.5352941176470588,
+   "served_from_cache": 0.455,
+   "semantic_false_hits": 0,
+   "models": {
+    "local-small": 177,
+    "cloud-large": 23
+   },
+   "onprem_share": 0.885,
+   "pii_requests": 30,
+   "pii_served_external": 0,
+   "pii_detected": 30,
+   "false_pii_flags": 0,
+   "false_pii_flags_on_negatives": 0,
+   "negatives": 20,
+   "served_by_fallback": 1,
+   "cost_usd": 0.0038475,
+   "latency": {
+    "all": {
+     "n": 200,
+     "p50_ms": 878.3000000000001,
+     "p95_ms": 1829.8799999999999,
+     "mean_ms": 809.125
+    },
+    "cache=exact": {
+     "n": 79,
+     "p50_ms": 2.8,
+     "p95_ms": 8.109999999999982,
+     "mean_ms": 4.188607594936709
+    },
+    "cache=semantic": {
+     "n": 12,
+     "p50_ms": 21.55,
+     "p95_ms": 513.4699999999992,
+     "mean_ms": 109.55000000000001
+    },
+    "cache=miss": {
+     "n": 79,
+     "p50_ms": 1459.0,
+     "p95_ms": 2498.7799999999997,
+     "mean_ms": 1462.6063291139244
+    },
+    "cache=bypass": {
+     "n": 30,
+     "p50_ms": 1468.0,
+     "p95_ms": 1778.65,
+     "mean_ms": 1487.7866666666664
+    },
+    "upstream=cloud-large": {
+     "n": 14,
+     "p50_ms": 906.6500000000001,
+     "p95_ms": 2057.349999999999,
+     "mean_ms": 1153.4214285714286
+    },
+    "upstream=local-small": {
+     "n": 95,
+     "p50_ms": 1474.3,
+     "p95_ms": 1981.6799999999998,
+     "mean_ms": 1516.122105263158
+    }
+   },
+   "wall_s": 161.9,
+   "cloud_calls": 19,
+   "cloud_failures_injected": 5,
+   "cloud_bodies": 19,
+   "pii_leaks_in_cloud_traffic": 0,
+   "metric_retries": 4.0,
+   "metric_fallbacks": 1.0,
+   "metric_cache_saved_usd": 0.0025399999999999997,
+   "metric_cache": {
+    "exact": 79.0,
+    "semantic": 12.0,
+    "miss": 79.0,
+    "bypass": 30.0
+   }
+  },
+  "no_cache": {
+   "n": 200,
+   "status": {
+    "200": 200
+   },
+   "errors": {},
+   "by_kind": {
+    "simple": 120,
+    "complex": 30,
+    "pii": 30,
+    "negative": 20
+   },
+   "by_lang": {
+    "ru": 92,
+    "kk": 60,
+    "en": 48
+   },
+   "by_team": {
+    "product": 158,
+    "risk": 42
+   },
+   "cache": {
+    "off": 200
+   },
+   "hit_rate": null,
+   "served_from_cache": 0.0,
+   "semantic_false_hits": 0,
+   "models": {
+    "local-small": 177,
+    "cloud-large": 23
+   },
+   "onprem_share": 0.885,
+   "pii_requests": 30,
+   "pii_served_external": 0,
+   "pii_detected": 30,
+   "false_pii_flags": 0,
+   "false_pii_flags_on_negatives": 0,
+   "negatives": 20,
+   "served_by_fallback": 1,
+   "cost_usd": 0.006365,
+   "latency": {
+    "all": {
+     "n": 200,
+     "p50_ms": 1460.75,
+     "p95_ms": 1942.1799999999992,
+     "mean_ms": 1459.226
+    },
+    "cache=exact": {
+     "n": 0,
+     "p50_ms": null,
+     "p95_ms": null,
+     "mean_ms": null
+    },
+    "cache=semantic": {
+     "n": 0,
+     "p50_ms": null,
+     "p95_ms": null,
+     "mean_ms": null
+    },
+    "cache=miss": {
+     "n": 0,
+     "p50_ms": null,
+     "p95_ms": null,
+     "mean_ms": null
+    },
+    "cache=bypass": {
+     "n": 0,
+     "p50_ms": null,
+     "p95_ms": null,
+     "mean_ms": null
+    },
+    "upstream=cloud-large": {
+     "n": 0,
+     "p50_ms": null,
+     "p95_ms": null,
+     "mean_ms": null
+    },
+    "upstream=local-small": {
+     "n": 0,
+     "p50_ms": null,
+     "p95_ms": null,
+     "mean_ms": null
+    }
+   },
+   "wall_s": 292.2,
+   "cloud_calls": 29,
+   "cloud_failures_injected": 6,
+   "cloud_bodies": 29,
+   "pii_leaks_in_cloud_traffic": 0,
+   "metric_retries": 5.0,
+   "metric_fallbacks": 1.0,
+   "metric_cache_saved_usd": 0.0,
+   "metric_cache": {
+    "exact": 0.0,
+    "semantic": 0.0,
+    "miss": 0.0,
+    "bypass": 0.0
+   }
+  },
+  "threshold_variants": [
+   {
+    "threshold": 0.92,
+    "n": 200,
+    "status": {
+     "200": 200
+    },
+    "errors": {},
+    "by_kind": {
+     "simple": 120,
+     "complex": 30,
+     "pii": 30,
+     "negative": 20
+    },
+    "by_lang": {
+     "ru": 92,
+     "kk": 60,
+     "en": 48
+    },
+    "by_team": {
+     "product": 158,
+     "risk": 42
+    },
+    "cache": {
+     "miss": 69,
+     "semantic": 32,
+     "bypass": 30,
+     "exact": 69
+    },
+    "hit_rate": 0.5941176470588235,
+    "served_from_cache": 0.505,
+    "semantic_false_hits": 0,
+    "models": {
+     "local-small": 177,
+     "cloud-large": 23
+    },
+    "onprem_share": 0.885,
+    "pii_requests": 30,
+    "pii_served_external": 0,
+    "pii_detected": 30,
+    "false_pii_flags": 0,
+    "false_pii_flags_on_negatives": 0,
+    "negatives": 20,
+    "served_by_fallback": 1,
+    "cost_usd": 0.0032975,
+    "latency": {
+     "all": {
+      "n": 200,
+      "p50_ms": 267.9,
+      "p95_ms": 1636.76,
+      "mean_ms": 786.4905
+     },
+     "cache=exact": {
+      "n": 69,
+      "p50_ms": 2.6,
+      "p95_ms": 3.6599999999999997,
+      "mean_ms": 8.334782608695653
+     },
+     "cache=semantic": {
+      "n": 32,
+      "p50_ms": 3.85,
+      "p95_ms": 50.684999999999995,
+      "mean_ms": 22.409375
+     },
+     "cache=miss": {
+      "n": 69,
+      "p50_ms": 1444.1999999999998,
+      "p95_ms": 1906.4199999999996,
+      "mean_ms": 1415.5159420289854
+     },
+     "cache=bypass": {
+      "n": 30,
+      "p50_ms": 1451.1999999999998,
+      "p95_ms": 3220.9849999999924,
+      "mean_ms": 1944.51
+     },
+     "upstream=cloud-large": {
+      "n": 12,
+      "p50_ms": 911.6,
+      "p95_ms": 2337.774999999998,
+      "mean_ms": 1179.591666666667
+     },
+     "upstream=local-small": {
+      "n": 87,
+      "p50_ms": 1450.9,
+      "p95_ms": 1913.0400000000002,
+      "mean_ms": 1630.4689655172408
+     }
+    }
+   }
+  ],
+  "baseline": {
+   "tier_matched_usd": 0.010959600000000003,
+   "all_large_usd": 0.05247000000000003
+  }
+ },
+ "pairs": {
+  "n_pairs": 40,
+  "n_equivalent": 17,
+  "threshold": 0.96,
+  "bge-m3": {
+   "gateway_true_hit_rate": 0.11764705882352941,
+   "gateway_false_hit_rate": 0.0,
+   "false_hits_by_tag": {},
+   "sweep": [
+    {
+     "threshold": 0.8,
+     "true_hit_rate": 0.8823529411764706,
+     "false_hit_rate": 0.6086956521739131
+    },
+    {
+     "threshold": 0.85,
+     "true_hit_rate": 0.7647058823529411,
+     "false_hit_rate": 0.5217391304347826
+    },
+    {
+     "threshold": 0.88,
+     "true_hit_rate": 0.5882352941176471,
+     "false_hit_rate": 0.34782608695652173
+    },
+    {
+     "threshold": 0.9,
+     "true_hit_rate": 0.4117647058823529,
+     "false_hit_rate": 0.34782608695652173
+    },
+    {
+     "threshold": 0.92,
+     "true_hit_rate": 0.35294117647058826,
+     "false_hit_rate": 0.2608695652173913
+    },
+    {
+     "threshold": 0.94,
+     "true_hit_rate": 0.17647058823529413,
+     "false_hit_rate": 0.13043478260869565
+    },
+    {
+     "threshold": 0.96,
+     "true_hit_rate": 0.11764705882352941,
+     "false_hit_rate": 0.0
+    },
+    {
+     "threshold": 0.98,
+     "true_hit_rate": 0.0,
+     "false_hit_rate": 0.0
+    }
+   ],
+   "sims": [
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.9407
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.8433
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.8196
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.5483
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.888
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.924
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.8834
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.8701
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.9098
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.9734
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.8568
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.9312
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.8542
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.9228
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.9663
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.7936
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.893
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.7917
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.9381
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.9441
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.9136
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8505
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.7958
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8586
+    },
+    {
+     "tag": "number",
+     "equivalent": false,
+     "sim": 0.8104
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.7972
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8709
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.953
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.9248
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.7449
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.9294
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.8772
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.9573
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.905
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8467
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8352
+    },
+    {
+     "tag": "cross_lang",
+     "equivalent": false,
+     "sim": 0.9233
+    },
+    {
+     "tag": "cross_lang",
+     "equivalent": false,
+     "sim": 0.8077
+    },
+    {
+     "tag": "cross_lang",
+     "equivalent": false,
+     "sim": 0.8841
+    },
+    {
+     "tag": "cross_lang",
+     "equivalent": false,
+     "sim": 0.6948
+    }
+   ]
+  },
+  "hashed": {
+   "gateway_true_hit_rate": 0.0,
+   "gateway_false_hit_rate": 0.0,
+   "false_hits_by_tag": {},
+   "sweep": [
+    {
+     "threshold": 0.8,
+     "true_hit_rate": 0.058823529411764705,
+     "false_hit_rate": 0.391304347826087
+    },
+    {
+     "threshold": 0.85,
+     "true_hit_rate": 0.0,
+     "false_hit_rate": 0.2608695652173913
+    },
+    {
+     "threshold": 0.88,
+     "true_hit_rate": 0.0,
+     "false_hit_rate": 0.043478260869565216
+    },
+    {
+     "threshold": 0.9,
+     "true_hit_rate": 0.0,
+     "false_hit_rate": 0.043478260869565216
+    },
+    {
+     "threshold": 0.92,
+     "true_hit_rate": 0.0,
+     "false_hit_rate": 0.0
+    },
+    {
+     "threshold": 0.94,
+     "true_hit_rate": 0.0,
+     "false_hit_rate": 0.0
+    },
+    {
+     "threshold": 0.96,
+     "true_hit_rate": 0.0,
+     "false_hit_rate": 0.0
+    },
+    {
+     "threshold": 0.98,
+     "true_hit_rate": 0.0,
+     "false_hit_rate": 0.0
+    }
+   ],
+   "sims": [
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.4897
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.4762
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.5887
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.0995
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.3376
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.6107
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.2767
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.2309
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.3281
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.8385
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.1653
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.5966
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.2087
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.2369
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.2286
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.2929
+    },
+    {
+     "tag": "paraphrase",
+     "equivalent": true,
+     "sim": 0.2428
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.8618
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8571
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8271
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.9169
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8545
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8753
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.7924
+    },
+    {
+     "tag": "number",
+     "equivalent": false,
+     "sim": 0.8704
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.7441
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.6788
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.7398
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.8391
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8626
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.7879
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.7542
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.8401
+    },
+    {
+     "tag": "opposite_action",
+     "equivalent": false,
+     "sim": 0.7173
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.6901
+    },
+    {
+     "tag": "entity",
+     "equivalent": false,
+     "sim": 0.794
+    },
+    {
+     "tag": "cross_lang",
+     "equivalent": false,
+     "sim": 0.0
+    },
+    {
+     "tag": "cross_lang",
+     "equivalent": false,
+     "sim": 0.1907
+    },
+    {
+     "tag": "cross_lang",
+     "equivalent": false,
+     "sim": 0.11
+    },
+    {
+     "tag": "cross_lang",
+     "equivalent": false,
+     "sim": 0.0205
+    }
+   ]
+  }
+ },
+ "fallback": {
+  "cloud_flaky_30pct": {
+   "requests": 100,
+   "status": {
+    "200": 100
+   },
+   "success_rate": 1.0,
+   "served_by_fallback": 81,
+   "models": {
+    "cloud-large": 19,
+    "local-small": 81
+   },
+   "cloud_calls": 33,
+   "onprem_calls": 81,
+   "retries": 9.0,
+   "latency": {
+    "n": 100,
+    "p50_ms": 113.01854999965144,
+    "p95_ms": 380.55935499887653,
+    "mean_ms": 178.15079400003015
+   }
+  },
+  "cloud_down": {
+   "requests": 40,
+   "status": {
+    "200": 40
+   },
+   "success_rate": 1.0,
+   "served_by_fallback": 40,
+   "models": {
+    "local-small": 40
+   },
+   "cloud_calls": 3,
+   "onprem_calls": 40,
+   "retries": 1.0,
+   "latency": {
+    "n": 40,
+    "p50_ms": 112.75529999966238,
+    "p95_ms": 114.09251500099344,
+    "mean_ms": 117.36640249996526
+   }
+  },
+  "onprem_down_simple": {
+   "requests": 30,
+   "status": {
+    "200": 30
+   },
+   "success_rate": 1.0,
+   "served_by_fallback": 30,
+   "models": {
+    "cloud-small": 30
+   },
+   "cloud_calls": 30,
+   "onprem_calls": 3,
+   "retries": 1.0,
+   "latency": {
+    "n": 30,
+    "p50_ms": 360.72839999997086,
+    "p95_ms": 370.3046550005638,
+    "mean_ms": 368.2818066667096
+   }
+  },
+  "onprem_down_pii": {
+   "requests": 10,
+   "status": {
+    "502": 2,
+    "503": 8
+   },
+   "success_rate": 0.0,
+   "served_by_fallback": 0,
+   "models": {
+    "-": 10
+   },
+   "cloud_calls": 0,
+   "onprem_calls": 3,
+   "retries": 1.0,
+   "latency": {
+    "n": 10,
+    "p50_ms": 1.44079999972746,
+    "p95_ms": 120.52545999949848,
+    "mean_ms": 23.10936000012589
+   }
+  },
+  "onprem_down_risk_team": {
+   "requests": 10,
+   "status": {
+    "502": 2,
+    "503": 8
+   },
+   "success_rate": 0.0,
+   "served_by_fallback": 0,
+   "models": {
+    "-": 10
+   },
+   "cloud_calls": 0,
+   "onprem_calls": 3,
+   "retries": 1.0,
+   "latency": {
+    "n": 10,
+    "p50_ms": 1.4203499995346647,
+    "p95_ms": 117.41168999969864,
+    "mean_ms": 22.533369999655406
+   }
+  }
+ },
+ "limits": {
+  "key_burst": {
+   "sent": 30,
+   "expected_ok": 10,
+   "ok": 10,
+   "rejected": 20
+  },
+  "key_refill_2s": {
+   "sent": 30,
+   "expected_ok": 10,
+   "ok": 10,
+   "rejected": 20
+  },
+  "team_burst_3_keys": {
+   "sent": 30,
+   "expected_ok": 20,
+   "ok": 20,
+   "rejected": 10
+  },
+  "daily_budget": {
+   "budget": 300,
+   "admitted": 11,
+   "tokens_used_at_rejection": 308,
+   "overshoot_tokens": 8,
+   "status": 429,
+   "code": "insufficient_quota",
+   "retry_after_s": 7998,
+   "seconds_to_utc_midnight": 7998
+  },
+  "metric_rate_limited": {
+   "rate": 50.0,
+   "budget": 1.0
+  }
+ }
+}

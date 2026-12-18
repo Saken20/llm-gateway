@@ -1,0 +1,40 @@
+{"lang": "en", "tag": "paraphrase", "equivalent": true, "a": "How do I open a savings account?", "b": "What's needed to open a savings account?"}
+{"lang": "en", "tag": "paraphrase", "equivalent": true, "a": "Is the bank open on Saturday?", "b": "Does the branch work on Saturdays?"}
+{"lang": "en", "tag": "paraphrase", "equivalent": true, "a": "How do I block my card?", "b": "How can I freeze my card?"}
+{"lang": "en", "tag": "paraphrase", "equivalent": true, "a": "What is the USD to KZT exchange rate?", "b": "How many tenge is one US dollar now?"}
+{"lang": "en", "tag": "paraphrase", "equivalent": true, "a": "How long does a transfer to Russia take?", "b": "How many days until money sent to Russia arrives?"}
+{"lang": "en", "tag": "paraphrase", "equivalent": true, "a": "What is the minimum deposit amount?", "b": "What's the smallest amount to open a deposit?"}
+{"lang": "ru", "tag": "paraphrase", "equivalent": true, "a": "Как открыть депозит?", "b": "Что нужно, чтобы открыть вклад?"}
+{"lang": "ru", "tag": "paraphrase", "equivalent": true, "a": "Курс доллара к тенге?", "b": "Сколько тенге стоит один доллар?"}
+{"lang": "ru", "tag": "paraphrase", "equivalent": true, "a": "Работает ли банк в субботу?", "b": "Открыто ли отделение банка по субботам?"}
+{"lang": "ru", "tag": "paraphrase", "equivalent": true, "a": "Как заблокировать карту?", "b": "Как мне заблокировать свою карту?"}
+{"lang": "ru", "tag": "paraphrase", "equivalent": true, "a": "Можно ли снять наличные без карты?", "b": "Как снять деньги в банкомате, если нет с собой карты?"}
+{"lang": "ru", "tag": "paraphrase", "equivalent": true, "a": "Какая комиссия за перевод на карту Kaspi?", "b": "Сколько стоит перевод на карту Kaspi?"}
+{"lang": "kk", "tag": "paraphrase", "equivalent": true, "a": "Депозитті қалай ашамын?", "b": "Депозит ашу үшін не істеу керек?"}
+{"lang": "kk", "tag": "paraphrase", "equivalent": true, "a": "Банк сенбіде жұмыс істей ме?", "b": "Сенбі күні банк ашық па?"}
+{"lang": "kk", "tag": "paraphrase", "equivalent": true, "a": "Картаны қалай бұғаттаймын?", "b": "Картамды бұғаттау үшін не істеймін?"}
+{"lang": "kk", "tag": "paraphrase", "equivalent": true, "a": "Доллар бағамы қандай?", "b": "Бір доллар қанша теңге тұрады?"}
+{"lang": "kk", "tag": "paraphrase", "equivalent": true, "a": "Ресейге аударым қанша уақыт алады?", "b": "Ресейге жіберген ақша қанша күнде жетеді?"}
+{"lang": "en", "tag": "opposite_action", "equivalent": false, "a": "How do I open a savings account?", "b": "How do I close a savings account?"}
+{"lang": "en", "tag": "entity", "equivalent": false, "a": "What is the USD to KZT exchange rate?", "b": "What is the EUR to KZT exchange rate?"}
+{"lang": "en", "tag": "entity", "equivalent": false, "a": "Is the bank open on Saturday?", "b": "Is the bank open on Sunday?"}
+{"lang": "en", "tag": "opposite_action", "equivalent": false, "a": "How do I block my card?", "b": "How do I unblock my card?"}
+{"lang": "en", "tag": "entity", "equivalent": false, "a": "What is the minimum deposit amount?", "b": "What is the maximum deposit amount?"}
+{"lang": "en", "tag": "entity", "equivalent": false, "a": "How long does a transfer to Russia take?", "b": "How long does a transfer to Turkey take?"}
+{"lang": "en", "tag": "entity", "equivalent": false, "a": "Translate 'thank you' into Kazakh.", "b": "Translate 'thank you' into Russian."}
+{"lang": "en", "tag": "number", "equivalent": false, "a": "What is 15% of 200000?", "b": "What is 15% of 300000?"}
+{"lang": "ru", "tag": "opposite_action", "equivalent": false, "a": "Как открыть депозит?", "b": "Как закрыть депозит?"}
+{"lang": "ru", "tag": "entity", "equivalent": false, "a": "Курс доллара к тенге?", "b": "Курс евро к тенге?"}
+{"lang": "ru", "tag": "entity", "equivalent": false, "a": "Работает ли банк в субботу?", "b": "Работает ли банк в воскресенье?"}
+{"lang": "ru", "tag": "opposite_action", "equivalent": false, "a": "Как заблокировать карту?", "b": "Как разблокировать карту?"}
+{"lang": "ru", "tag": "entity", "equivalent": false, "a": "Какая комиссия за перевод на карту Kaspi?", "b": "Какая комиссия за перевод на карту Halyk?"}
+{"lang": "ru", "tag": "opposite_action", "equivalent": false, "a": "Можно ли снять наличные без карты?", "b": "Можно ли внести наличные без карты?"}
+{"lang": "kk", "tag": "opposite_action", "equivalent": false, "a": "Депозитті қалай ашамын?", "b": "Депозитті қалай жабамын?"}
+{"lang": "kk", "tag": "entity", "equivalent": false, "a": "Банк сенбіде жұмыс істей ме?", "b": "Банк жексенбіде жұмыс істей ме?"}
+{"lang": "kk", "tag": "opposite_action", "equivalent": false, "a": "Картаны қалай бұғаттаймын?", "b": "Картаны бұғаттан қалай шығарамын?"}
+{"lang": "kk", "tag": "entity", "equivalent": false, "a": "Доллар бағамы қандай?", "b": "Еуро бағамы қандай?"}
+{"lang": "kk", "tag": "entity", "equivalent": false, "a": "Ресейге аударым қанша уақыт алады?", "b": "Түркияға аударым қанша уақыт алады?"}
+{"lang": "en/ru", "tag": "cross_lang", "equivalent": false, "a": "How do I block my card?", "b": "Как заблокировать карту?"}
+{"lang": "ru/kk", "tag": "cross_lang", "equivalent": false, "a": "Как открыть депозит?", "b": "Депозитті қалай ашамын?"}
+{"lang": "en/kk", "tag": "cross_lang", "equivalent": false, "a": "Is the bank open on Saturday?", "b": "Банк сенбіде жұмыс істей ме?"}
+{"lang": "ru/en", "tag": "cross_lang", "equivalent": false, "a": "Курс доллара к тенге?", "b": "What is the USD to KZT exchange rate?"}

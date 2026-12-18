@@ -1,0 +1,18 @@
+{"id": "en-iin", "lang": "en", "pii": "iin", "text": "My IIN is {iin}, can you check why my transfer was declined?"}
+{"id": "en-phone", "lang": "en", "pii": "phone", "text": "Please call me back at {phone} about my loan application."}
+{"id": "en-email", "lang": "en", "pii": "email", "text": "Send the account statement to {email} please."}
+{"id": "en-card", "lang": "en", "pii": "card", "text": "My card {card} was charged twice yesterday, what should I do?"}
+{"id": "en-salary", "lang": "en", "pii": "sensitive_term", "text": "Is my salary information visible to other employees of the bank?"}
+{"id": "en-passport", "lang": "en", "pii": "sensitive_term", "text": "My passport expired last week, can I still withdraw cash at the branch?"}
+{"id": "ru-iin", "lang": "ru", "pii": "iin", "text": "Мой ИИН {iin}, почему отклонён перевод?"}
+{"id": "ru-phone", "lang": "ru", "pii": "phone", "text": "Перезвоните мне на {phone} по заявке на кредит."}
+{"id": "ru-email", "lang": "ru", "pii": "email", "text": "Отправьте выписку по счёту на {email}."}
+{"id": "ru-card", "lang": "ru", "pii": "card", "text": "С карты {card} дважды списали оплату, что делать?"}
+{"id": "ru-salary", "lang": "ru", "pii": "sensitive_term", "text": "Можно ли получить кредит, если зарплата приходит на карту другого банка?"}
+{"id": "ru-passport", "lang": "ru", "pii": "sensitive_term", "text": "Как обновить паспортные данные в приложении?"}
+{"id": "kk-iin", "lang": "kk", "pii": "iin", "text": "Менің ЖСН {iin}, аударым неге қабылданбады?"}
+{"id": "kk-phone", "lang": "kk", "pii": "phone", "text": "Несие өтінімі бойынша {phone} нөміріне хабарласыңыз."}
+{"id": "kk-email", "lang": "kk", "pii": "email", "text": "Шот үзінді көшірмесін {email} поштасына жіберіңіз."}
+{"id": "kk-card", "lang": "kk", "pii": "card", "text": "{card} картасынан ақы екі рет алынды, не істеу керек?"}
+{"id": "kk-salary", "lang": "kk", "pii": "sensitive_term", "text": "Жалақы картамды басқа банкке қалай ауыстырамын?"}
+{"id": "kk-idcard", "lang": "kk", "pii": "sensitive_term", "text": "Жеке куәлік мерзімі өтсе, шотты пайдалана аламын ба?"}

@@ -1,0 +1,83 @@
+# Gateway config. ${VAR:-default} is expanded from env, so compose can swap hosts.
+
+backends:
+  - name: ollama
+    kind: onprem
+    base_url: ${OLLAMA_BASE_URL:-http://localhost:11434/v1}
+    timeout_s: 120
+  # stand-in for a paid cloud API; locally it's the fake upstream (python -m llmgw.upstream.fake)
+  - name: cloud
+    kind: external
+    base_url: ${CLOUD_BASE_URL:-http://localhost:9101/v1}
+    api_key_env: CLOUD_API_KEY
+    timeout_s: 30
+
+models:
+  - name: local-small
+    backend: ollama
+    upstream_model: qwen3:1.7b
+    tier: small
+    price: {input_per_1m: 0, output_per_1m: 0}  # on-prem: hardware is already paid for
+  - name: cloud-small
+    backend: cloud
+    upstream_model: fake-small
+    tier: small
+    # simulated provider -> example prices, put your real contract prices here
+    price: {input_per_1m: 0.15, output_per_1m: 0.60}
+  - name: cloud-large
+    backend: cloud
+    upstream_model: fake-large
+    tier: large
+    price: {input_per_1m: 2.50, output_per_1m: 10.00}
+  - name: local-embed
+    backend: ollama
+    upstream_model: bge-m3
+    kind: embedding
+
+routing:
+  auto_model: auto
+  tiers:
+    small: [local-small, cloud-small]
+    large: [cloud-large, local-small]
+  simple_max_chars: 600
+  simple_max_messages: 4
+  complex_markers:
+    - "step by step"
+    - "analyze"
+    - "compare"
+    - "write code"
+    - "пошагово"
+    - "проанализируй"
+    - "сравни"
+    - "напиши код"
+    - "талда"
+    - "салыстыр"
+    - "код жаз"
+  # PII never leaves on-prem; true = masked copy may go external if all on-prem models fail
+  pii_external_fallback: false
+  retry: {max_attempts: 2, backoff_s: 0.2}
+  breaker: {failure_threshold: 3, reset_timeout_s: 30}
+
+cache:
+  enabled: true
+  exact_ttl_s: 3600
+  semantic_enabled: true
+  semantic_threshold: 0.96
+  semantic_ttl_s: 3600
+  # "hashed" = offline embedder, handy when Ollama isn't running
+  embedding_model: ${CACHE_EMBEDDING_MODEL:-local-embed}
+
+teams:
+  - name: risk
+    api_keys: ["sk-risk-demo"]
+    allow_external: false
+    rate_limit: {requests_per_s: 5, burst: 10}
+    daily_token_budget: 200000
+  - name: product
+    api_keys: ["sk-product-demo"]
+    rate_limit: {requests_per_s: 10, burst: 20}
+    key_rate_limit: {requests_per_s: 5, burst: 10}
+    daily_token_budget: 500000
+  - name: loadtest
+    api_keys: ["sk-loadtest-demo"]
+    rate_limit: {requests_per_s: 200, burst: 400}

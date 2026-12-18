@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-18 21:46 UTC",
+ "machine": {
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "cores": 12,
+  "ram_gb": 5.9,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB",
+  "python": "3.13.13"
+ },
+ "ollama_info": {
+  "version": "0.40.22",
+  "models": [
+   "bge-m3:latest",
+   "qwen3-vl:2b",
+   "qwen3:1.7b"
+  ]
+ },
+ "fake": {
+  "upstream_latency_ms": 50,
+  "runs": [
+   {
+    "scenario": "direct",
+    "concurrency": 1,
+    "requests": 200,
+    "errors": 0,
+    "rps": 15.72564103118584,
+    "p50_ms": 63.667150000583206,
+    "p95_ms": 65.24047999992035,
+    "cache": {}
+   },
+   {
+    "scenario": "miss",
+    "concurrency": 1,
+    "requests": 200,
+    "errors": 0,
+    "rps": 15.468413731187391,
+    "p50_ms": 63.97354999990057,
+    "p95_ms": 65.37148499901377,
+    "cache": {
+     "miss": 200
+    }
+   },
+   {
+    "scenario": "hit",
+    "concurrency": 1,
+    "requests": 200,
+    "errors": 0,
+    "rps": 529.0767346429365,
+    "p50_ms": 1.8374499995843507,
+    "p95_ms": 2.1626299992021805,
+    "cache": {
+     "exact": 200
+    }
+   },
+   {
+    "scenario": "direct",
+    "concurrency": 10,
+    "requests": 200,
+    "errors": 0,
+    "rps": 157.3303432177289,
+    "p50_ms": 63.159649999761314,
+    "p95_ms": 66.02020999953301,
+    "cache": {}
+   },
+   {
+    "scenario": "miss",
+    "concurrency": 10,
+    "requests": 200,
+    "errors": 0,
+    "rps": 151.11734654869963,
+    "p50_ms": 64.16000000081112,
+    "p95_ms": 71.19348499982151,
+    "cache": {
+     "miss": 200
+    }
+   },
+   {
+    "scenario": "hit",
+    "concurrency": 10,
+    "requests": 200,
+    "errors": 0,
+    "rps": 504.4594212848278,
+    "p50_ms": 1.8588000002637273,
+    "p95_ms": 2.480569999988802,
+    "cache": {
+     "exact": 200
+    }
+   },
+   {
+    "scenario": "direct",
+    "concurrency": 50,
+    "requests": 1000,
+    "errors": 0,
+    "rps": 764.2947771840604,
+    "p50_ms": 63.922799999090785,
+    "p95_ms": 66.77030500095498,
+    "cache": {}
+   },
+   {
+    "scenario": "miss",
+    "concurrency": 50,
+    "requests": 1000,
+    "errors": 0,
+    "rps": 263.583339055278,
+    "p50_ms": 187.3736999996254,
+    "p95_ms": 192.58997000079034,
+    "cache": {
+     "miss": 999,
+     "bypass": 1
+    }
+   },
+   {
+    "scenario": "hit",
+    "concurrency": 50,
+    "requests": 1000,
+    "errors": 0,
+    "rps": 530.0324326844385,
+    "p50_ms": 1.8478500005585374,
+    "p95_ms": 2.012364999791316,
+    "cache": {
+     "exact": 1000
+    }
+   }
+  ]
+ },
+ "overhead": {
+  "requests": 500,
+  "direct": {
+   "concurrency": 1,
+   "requests": 500,
+   "errors": 0,
+   "rps": 1512.3358208240634,
+   "p50_ms": 0.6446999996114755,
+   "p95_ms": 0.7244649989843309,
+   "cache": {}
+  },
+  "gateway nocache": {
+   "concurrency": 1,
+   "requests": 500,
+   "errors": 0,
+   "rps": 391.3498533064624,
+   "p50_ms": 2.492099999471975,
+   "p95_ms": 2.849019999212032,
+   "cache": {
+    "bypass": 500
+   }
+  },
+  "gateway miss": {
+   "concurrency": 1,
+   "requests": 500,
+   "errors": 0,
+   "rps": 268.713041880132,
+   "p50_ms": 3.6452999993343838,
+   "p95_ms": 4.100059999564109,
+   "cache": {
+    "miss": 500
+   }
+  },
+  "gateway hit": {
+   "concurrency": 1,
+   "requests": 500,
+   "errors": 0,
+   "rps": 531.0437558820639,
+   "p50_ms": 1.8524000006436836,
+   "p95_ms": 1.9902100004401284,
+   "cache": {
+    "exact": 500
+   }
+  }
+ },
+ "ollama": {
+  "max_tokens": 64,
+  "runs": [
+   {
+    "target": "ollama direct",
+    "concurrency": 1,
+    "requests": 12,
+    "errors": 0,
+    "rps": 1.519857392794238,
+    "p50_ms": 579.2334000007031,
+    "p95_ms": 1109.9612099999827,
+    "cache": {}
+   },
+   {
+    "target": "via gateway",
+    "concurrency": 1,
+    "requests": 12,
+    "errors": 0,
+    "rps": 1.7331945949574452,
+    "p50_ms": 570.5398500003867,
+    "p95_ms": 703.3722700000906,
+    "cache": {
+     "bypass": 12
+    },
+    "overhead_p50_ms": -8.693550000316463
+   },
+   {
+    "target": "ollama direct",
+    "concurrency": 4,
+    "requests": 12,
+    "errors": 0,
+    "rps": 1.7677600257515966,
+    "p50_ms": 2005.1651499998115,
+    "p95_ms": 2381.830875000378,
+    "cache": {}
+   },
+   {
+    "target": "via gateway",
+    "concurrency": 4,
+    "requests": 12,
+    "errors": 0,
+    "rps": 1.775375996525514,
+    "p50_ms": 1998.5657499992158,
+    "p95_ms": 2371.127519999118,
+    "cache": {
+     "bypass": 12
+    },
+    "overhead_p50_ms": -6.599400000595779
+   }
+  ]
+ }
+}
